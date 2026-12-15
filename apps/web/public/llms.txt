@@ -1,0 +1,27 @@
+# Matheus Rocha (Matheus Magalhães da Rocha)
+
+> Portfólio de Desenvolvedor Full Stack com foco em Front-end e 5+ anos de experiência em produtos web com React, Next.js, TypeScript, Laravel, Inertia.js, Vue 3 e Python. Baseado em Presidente Prudente, SP, Brasil.
+
+## Experiência Profissional
+- Agência Fuel (Jun 2021 - Atual · Presidente Prudente, SP): Desenvolvedor Full Stack responsável pelas entregas web da agência (sites, e-commerces, plataformas em Next.js/Laravel, painel multi-tenant de gestão de mídias com PostgreSQL, Cloudflare R2 e OpenAI, além de projetos em WordPress e Magento 2).
+- Yup.ai / Yup.chat (Dez 2024 - Nov 2025 · Remoto): Desenvolvedor Front-end em plataforma SaaS multi-tenant de automação com IA (Next.js, React, TypeScript, React Query, Zustand, WebSockets, Vue 3, ApexCharts, Python/FastAPI e SQLAlchemy).
+- Freelancer (Jun 2023 - Atual · Remoto): Desenvolvimento full stack e implementação fiel a layouts do Figma em projetos como Seguro Light, Vida Radiologia, T2R e Educaba.
+
+## Projetos em Destaque
+- Seguro Light (https://www.segurolight.com.br | https://github.com/Matheusmdr/seguro-light): Plataforma de cotação SUSEP em TypeScript, React, Inertia.js, Laravel, Motion, Tailwind CSS e Zod.
+- IRPP - Instituto de Radiologia de Presidente Prudente (https://www.irpp.com.br): Portal institucional e painel editorial em Laravel, Inertia.js, React, TypeScript e Tailwind CSS.
+- Clínica Vida Radiologia (https://www.clinicavidaradiologia.com.br | https://github.com/Matheusmdr/vida-radiologia): Site institucional e painel de exames em Osvaldo Cruz/SP e região (Laravel, Inertia.js, React, TypeScript, Tailwind CSS).
+- Petroplus (https://petroplus.com.br | https://github.com/Matheusmdr/petroplus): Site corporativo multilíngue em TypeScript, React, Inertia.js, Laravel e Framer Motion.
+- Clínica Otologic (https://otologic.com.br | https://github.com/Matheusmdr/otologic): Site institucional e agendamento em Presidente Prudente/SP (React, Laravel, Radix UI, Tailwind CSS, Zod).
+- Farinheira Vô Jorge (https://www.farinheiravojorge.com.br | https://github.com/Matheusmdr/vo-jorge): Portal multilíngue para indústria alimentícia exportadora (TypeScript, React, Inertia.js, Laravel, i18n).
+- Educaba (https://educaba-frontend.vercel.app | https://github.com/Matheusmdr/educaba-frontend): Interface web em Next.js e TypeScript para gestão clínica de pacientes e programas ABA.
+- T2R (https://github.com/Matheusmdr/t2r-website): Design no Figma e desenvolvimento completo em Laravel, Inertia.js, React, TypeScript e MySQL.
+- CandiFill (https://github.com/Matheusmdr/CandiFill): Extensão de navegador em TypeScript para preenchimento estruturado de candidaturas.
+
+## Formação Acadêmica
+- Bacharelado em Ciência da Computação pela UNESP (Presidente Prudente, SP · 2019–2023), com pesquisa PIBIC em Inteligência Artificial Explicável (XAI).
+
+## Contato
+- E-mail: matheus.m.rocha@unesp.br
+- GitHub: https://github.com/Matheusmdr
+- LinkedIn: https://linkedin.com/in/matheus-magalhães-da-rocha

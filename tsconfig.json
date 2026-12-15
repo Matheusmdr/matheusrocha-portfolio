@@ -1,0 +1,3 @@
+{
+	"extends": "@site-servicos/config/tsconfig.base.json"
+}

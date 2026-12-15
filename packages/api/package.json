@@ -1,0 +1,25 @@
+{
+	"name": "@site-servicos/api",
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./storage": "./src/storage/supabase.ts",
+		"./*": "./src/*.ts"
+	},
+	"scripts": {
+		"check-types": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@site-servicos/auth": "workspace:*",
+		"@site-servicos/db": "workspace:*",
+		"@supabase/supabase-js": "^2.120.0",
+		"@trpc/client": "catalog:",
+		"@trpc/server": "catalog:",
+		"drizzle-orm": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@site-servicos/config": "workspace:*",
+		"typescript": "catalog:"
+	}
+}
